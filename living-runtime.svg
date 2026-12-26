@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="344" viewBox="0 0 1280 344" role="img" aria-labelledby="title desc">
+  <title id="title">Living Runtime by Cihan Atak, AI Engineer</title>
+  <desc id="desc">In a Claude Code benchmark, LR Memory carried a baseline of 25.9 milliseconds from one session into the next, where the new run measured 0.7 milliseconds.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.5"><stop stop-color="#091525"/><stop offset="1" stop-color="#122943"/></linearGradient>
+    <pattern id="dot" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7ca6de" fill-opacity=".24"/></pattern>
+  </defs>
+  <rect width="1280" height="344" rx="23" fill="url(#bg)"/>
+  <rect x="688" width="580" height="342" rx="23" fill="url(#dot)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="none" stroke-width="9" stroke-linejoin="round">
+      <path d="M60 53v40h29" stroke="#5dedc3"/>
+      <path d="M83 78V53h18c16 0 16 23 0 23h-5l19 19" stroke="#ecf7ff"/>
+    </g>
+    <text x="144" y="83" font-size="24" font-weight="bold" letter-spacing="1.4" fill="#e8efff">CIHAN ATAK</text>
+    <circle cx="331" cy="75" r="3.7" fill="#5dedc3"/>
+    <text x="355" y="83" font-size="24" font-weight="bold" letter-spacing="1.4" fill="#5dedc3">AI ENGINEER</text>
+    <text x="52" y="196" font-size="81" font-weight="bold" letter-spacing="-3.2" fill="#ffffff">Living Runtime</text>
+    <text x="58" y="255" font-size="29" fill="#c3d4ec">Memory and verification for AI agents</text>
+    <g fill="#0b1d33" stroke="#456080" stroke-width="1.4">
+      <rect x="730" y="48" width="490" height="102" rx="14"/>
+      <rect x="730" y="194" width="490" height="102" rx="14"/>
+    </g>
+    <path d="M768 150v40l-7-8m7 8 7-8" fill="none" stroke="#5dedc3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="17" font-weight="bold" letter-spacing="1">
+      <text x="760" y="84" fill="#8ab6ff">SESSION 01</text>
+      <text x="796" y="178" fill="#5dedc3">LR MEMORY</text>
+      <text x="760" y="230" fill="#8ab6ff">SESSION 02</text>
+    </g>
+    <g font-size="25">
+      <text x="760" y="123" fill="#f1f6ff">Save baseline</text>
+      <text x="1188" y="123" text-anchor="end" font-weight="bold" fill="#5dedc3">25.9 ms</text>
+      <text x="760" y="269" fill="#f1f6ff">Compare runs</text>
+      <text x="1188" y="269" text-anchor="end" font-weight="bold" fill="#f1f6ff"><tspan fill="#5dedc3">25.9 ms</tspan>  /  0.7 ms</text>
+    </g>
+  </g>
+</svg>
