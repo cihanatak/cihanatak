@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="276" viewBox="0 0 1136 276" role="img" aria-labelledby="title desc">
+  <title id="title">Cihan Atak — Scientific computing and AI evaluation</title>
+  <desc id="desc">The first 2.5 milliseconds of two simulated compound action potentials from the NCVD Tool example. The trace from 4 cm farther along the nerve is delayed and broader.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1927"/><stop offset="1" stop-color="#102e3b"/></linearGradient>
+  </defs>
+  <rect width="1136" height="276" fill="url(#bg)" rx="18"/>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <path d="M48 60h22l5-11 7 21 7-10h23" stroke="#64e5cf" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="130" y="65" fill="#94ecdb" font-size="16" font-weight="bold" letter-spacing="2.3">RESEARCH SOFTWARE</text>
+    <text x="45" y="148" font-size="72" font-weight="bold" letter-spacing="-2.5" fill="#f3fafb">Cihan Atak</text>
+    <text x="48" y="192" font-size="26" fill="#e1eaf4">Scientific computing &amp; AI evaluation</text>
+    <text x="48" y="228" font-size="21" fill="#abc5d5">Biophysics · Signal processing · Python</text>
+    <g stroke="#89adc5" opacity=".18">
+      <path d="M576 58V220"/><path d="M678.5 58V220"/><path d="M781 58V220"/><path d="M883.5 58V220"/><path d="M986 58V220"/><path d="M1088.5 58V220"/>
+      <path d="M576 64h512.5"/><path d="M576 104h512.5"/><path d="M576 144h512.5"/><path d="M576 184h512.5"/><path d="M576 224h512.5"/>
+    </g>
+    <g font-size="16.5" fill="#bed1df">
+      <text x="576" y="36" font-weight="bold" letter-spacing="1">SIMULATED NERVE SIGNALS</text>
+      <circle cx="893" cy="30" r="5" fill="#5ee7cd"/><text x="907" y="36">0 cm</text>
+      <circle cx="1004" cy="30" r="5" fill="#ffbe77"/><text x="1017" y="36">4 cm</text>
+      <text x="576" y="249" text-anchor="middle">0</text><text x="678.5" y="249" text-anchor="middle">0.5</text><text x="781" y="249" text-anchor="middle">1</text><text x="883.5" y="249" text-anchor="middle">1.5</text><text x="986" y="249" text-anchor="middle">2</text><text x="1088.5" y="249" text-anchor="middle">2.5 ms</text>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M576 184 L580.1 184 L584.2 184 L588.3 184 L592.4 184 L596.5 184 L600.6 184 L604.7 184 L608.8 184 L612.9 184 L617 184 L621.1 184 L625.2 184 L629.3 184 L633.4 184 L637.5 184 L641.6 184 L645.7 184 L649.8 184 L653.9 184 L658 184 L662.1 184 L666.2 184 L670.3 184 L674.4 184 L678.5 184 L682.6 184 L686.7 184 L690.8 184 L694.9 184 L699 184 L703.1 184 L707.2 184 L711.3 184 L715.4 184 L719.5 184 L723.6 184 L727.7 184 L731.8 184 L735.9 184 L740 184 L744.1 184 L748.2 184 L752.3 184 L756.4 184 L760.5 183.99 L764.6 183.98 L768.7 183.96 L772.8 183.92 L776.9 183.85 L781 183.71 L785.1 183.48 L789.2 183.11 L793.3 182.53 L797.4 181.67 L801.5 180.45 L805.6 178.77 L809.7 176.57 L813.8 173.77 L817.9 170.34 L822 166.3 L826.1 161.69 L830.2 156.64 L834.3 151.34 L838.4 146 L842.5 140.92 L846.6 136.38 L850.7 132.67 L854.8 130.03 L858.9 128.64 L863 128.59 L867.1 129.89 L871.2 132.44 L875.3 136.08 L879.4 140.56 L883.5 145.64 L887.6 151.05 L891.7 156.53 L895.8 161.86 L899.9 166.88 L904 171.43 L908.1 175.44 L912.2 178.83 L916.3 181.57 L920.4 183.65 L924.5 185.09 L928.6 185.92 L932.7 186.18 L936.8 185.97 L940.9 185.35 L945 184.42 L949.1 183.29 L953.2 182.04 L957.3 180.78 L961.4 179.58 L965.5 178.52 L969.6 177.65 L973.7 177.01 L977.8 176.64 L981.9 176.52 L986 176.64 L990.1 176.99 L994.2 177.51 L998.3 178.16 L1002.4 178.9 L1006.5 179.66 L1010.6 180.42 L1014.7 181.12 L1018.8 181.75 L1022.9 182.3 L1027 182.76 L1031.1 183.12 L1035.2 183.41 L1039.3 183.63 L1043.4 183.79 L1047.5 183.92 L1051.6 184.01 L1055.7 184.07 L1059.8 184.13 L1063.9 184.17 L1068 184.2 L1072.1 184.23 L1076.2 184.26 L1080.3 184.29 L1084.4 184.31 L1088.5 184.32" stroke="#ffbe77" stroke-width="4.5"/>
+      <path d="M576 184 L580.1 184 L584.2 184 L588.3 184 L592.4 184 L596.5 184 L600.6 184 L604.7 184 L608.8 184 L612.9 184 L617 184 L621.1 184 L625.2 184 L629.3 184 L633.4 183.99 L637.5 183.97 L641.6 183.91 L645.7 183.78 L649.8 183.49 L653.9 182.9 L658 181.79 L662.1 179.79 L666.2 176.44 L670.3 171.19 L674.4 163.5 L678.5 153 L682.6 139.68 L686.7 124.04 L690.8 107.21 L694.9 90.88 L699 77.01 L703.1 67.56 L707.2 64 L711.3 67.06 L715.4 76.57 L719.5 91.48 L723.6 110.15 L727.7 130.63 L731.8 151 L735.9 169.65 L740 185.42 L744.1 197.65 L748.2 206.17 L752.3 211.16 L756.4 213.12 L760.5 212.66 L764.6 210.47 L768.7 207.21 L772.8 203.43 L776.9 199.59 L781 196.01 L785.1 192.9 L789.2 190.33 L793.3 188.33 L797.4 186.84 L801.5 185.78 L805.6 185.07 L809.7 184.62 L813.8 184.34 L817.9 184.18 L822 184.09 L826.1 184.04 L830.2 184.02 L834.3 184.01 L838.4 184 L842.5 184 L846.6 184 L850.7 184 L854.8 184 L858.9 184 L863 184 L867.1 184 L871.2 184 L875.3 184 L879.4 184 L883.5 184 L887.6 184 L891.7 184 L895.8 184 L899.9 184 L904 184 L908.1 184 L912.2 184 L916.3 184 L920.4 184 L924.5 184 L928.6 184 L932.7 184 L936.8 184 L940.9 184 L945 184 L949.1 184 L953.2 184 L957.3 184 L961.4 184 L965.5 184 L969.6 184 L973.7 184 L977.8 184 L981.9 184 L986 184 L990.1 184 L994.2 184 L998.3 184 L1002.4 184 L1006.5 184 L1010.6 184 L1014.7 184 L1018.8 184 L1022.9 184 L1027 184 L1031.1 184 L1035.2 184 L1039.3 184 L1043.4 184 L1047.5 184 L1051.6 184 L1055.7 184 L1059.8 184 L1063.9 184 L1068 184 L1072.1 184 L1076.2 184 L1080.3 184 L1084.4 184 L1088.5 184" stroke="#5ee7cd" stroke-width="3.5"/>
+    </g>
+    <circle cx="707.2" cy="64" r="5.5" fill="#5ee7cd" stroke="#0c1c29" stroke-width="1.5"/>
+    <circle cx="863" cy="128.59" r="5.5" fill="#ffbe77" stroke="#0c1c29" stroke-width="1.5"/>
+  </g>
+</svg>
