@@ -1,31 +1,37 @@
-[![Cihan Atak — Scientific computing and AI evaluation. Two simulated nerve signals recorded 4 cm apart.](./signals.svg)](https://cihanatak.com/en)
+[![Living Runtime by Cihan Atak, AI Engineer. LR Memory carries a benchmark result into a fresh Claude Code session.](./living-runtime.svg)](https://github.com/cihanatak/lr-memory)
 
-[**Portfolio**](https://cihanatak.com/en) · [Research & publications](https://cihanatak.com/en/research) · [Software](https://cihanatak.com/en/products)
+[**Explore Living Runtime**](https://github.com/cihanatak/lr-memory) · [Benchmark design](https://github.com/cihanatak/lr-memory/blob/main/bench/cross_session/DESIGN.md) · [Portfolio](https://cihanatak.com/en)
 
-I teach biophysics and medical physics. I build Python tools for questions I can test against a known answer, from estimating how fast a nerve signal travels to checking what a coding agent remembers between sessions.
+I'm **Cihan Atak**, an AI engineer and the creator of **Living Runtime (LR)**. I build tools that help AI coding agents pick up unfinished work, check their claims against actual test results and make failures easier to investigate.
 
-## Selected work
+## Living Runtime for Claude Code
 
-### [NCVD Tool](https://github.com/cihanatak/Cihan_NCVD_Tool) · Computational biophysics
+A coding agent ran a benchmark yesterday. Today, in a fresh session, it needs to compare the new result with the original. The baseline was never committed. **Can the agent recover the number and say where it came from?**
 
-How much can two electrical signals tell us about the speeds of individual nerve fibers? I simulate a nerve bundle, estimate its conduction velocity distribution using regularized Fourier deconvolution or nonnegative least squares, and compare the estimate with the simulated distribution.
+I built three open-source plugins around problems like this.
 
-The traces above show the first 2.5 ms of the [synthetic example](https://github.com/cihanatak/Cihan_NCVD_Tool/tree/main/examples). The second peak arrives later and spreads out as the signal travels another 4 cm.
+| Plugin | What it does |
+| --- | --- |
+| [**LR Memory**](https://github.com/cihanatak/lr-memory#lr-memory) | Retrieves relevant context from earlier sessions, including the original benchmark value. |
+| [**COL**](https://github.com/cihanatak/lr-memory/tree/main/plugins/col) | Checks claims against files, commits and test output. For example, did the tests run after the last edit? |
+| [**Mind**](https://github.com/cihanatak/lr-memory/tree/main/plugins/mind) | Shows which behaviors have been measured, which failed and which still lack evidence on a local dashboard. |
 
-[Run the simulation](https://github.com/cihanatak/Cihan_NCVD_Tool#usage) · [Inspect the estimator](https://github.com/cihanatak/Cihan_NCVD_Tool/blob/main/src/pnba/ncvd.py) · [Model limitations](https://github.com/cihanatak/Cihan_NCVD_Tool#status-and-limitations)
+### What changed in the test?
 
-### [LR Memory](https://github.com/cihanatak/lr-memory) · AI evaluation
+In the example above, the agent recovered yesterday's **25.9 ms** baseline and compared it with today's **0.7 ms** result. These are measurements from the example task.
 
-I built a memory plugin for Claude Code and designed a test for recall across sessions. In a five-scenario pilot with comparable token budgets, Claude Code passed **12 of 20 checks** with LR Memory and **3 of 20** with its built-in memory alone.
+| Five paired runs of one coding task | Memory checks passed | Task checks passed |
+| --- | ---: | ---: |
+| Claude Code with built-in memory | 3 / 20 | 23 / 25 |
+| Claude Code with LR Memory 0.3.0 | **12 / 20** | **25 / 25** |
 
-[Read the experiment design](https://github.com/cihanatak/lr-memory/blob/main/bench/cross_session/DESIGN.md) · [Explore the benchmark](https://github.com/cihanatak/lr-memory/tree/main/bench/cross_session)
+This was a small pilot on one model with comparable token budgets. The agent recovered facts more reliably, but still missed instructions about response length. [See the test cases, scoring and limitations](https://github.com/cihanatak/lr-memory/blob/main/bench/cross_session/DESIGN.md).
 
-### [Burnmeter](https://github.com/cihanatak/BurnMeter) · Developer tools
+## Working with me
 
-I built a local dashboard that estimates usage costs from Claude Code and Codex session logs. It breaks down activity by project, session and model. The demo uses generated logs so anyone can explore the dashboard without sharing private sessions.
+I use Claude Code and Codex to build Python applications, automate repetitive workflows and test AI agents. I start with a concrete failure case and deliver working code, repeatable checks and setup instructions.
 
-[See the dashboard](https://github.com/cihanatak/BurnMeter#burnmeter) · [Inspect the synthetic data generator](https://github.com/cihanatak/BurnMeter/blob/main/tests/generate_fixture.py)
+- [**Burnmeter**](https://github.com/cihanatak/BurnMeter) estimates Claude Code and Codex usage costs by project, session and model from local logs.
+- [**NCVD Tool**](https://github.com/cihanatak/Cihan_NCVD_Tool) compares two numerical methods against simulated nerve data. I also teach biophysics and medical physics.
 
----
-
-**Tools** &nbsp; Python · NumPy · SciPy · pandas · Matplotlib · MATLAB · SQL · Git · Linux
+[Software projects](https://cihanatak.com/en/products) · [Research and publications](https://cihanatak.com/en/research)
