@@ -1,24 +1,37 @@
-# Cihan Atak <img align="right" src="./assets/cortex.png" width="23%" alt="" />
+<a href="https://github.com/cihanatak/lr-memory">
+  <picture>
+    <source media="(max-width: 680px)" srcset="./assets/lr-brain-small.webp">
+    <img src="./assets/lr-brain.webp" width="100%" alt="Cihan Atak, AI engineer. Living Runtime — memory and verification for Claude Code.">
+  </picture>
+</a>
 
-**AI Engineer · Biophysics Lecturer**
+<p align="center">
+  <a href="https://github.com/cihanatak/lr-memory#install"><strong>Install Living Runtime</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/checkout.md"><strong>Run the demo</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/checkout.tr.md">Türkçe</a> &nbsp; · &nbsp;
+  <a href="https://cihanatak.com/en">cihanatak.com</a> &nbsp; · &nbsp;
+  <a href="https://cihanatak.com/en/research">Research</a>
+</p>
 
-I build tools for AI coding agents and use Python to study how electrical signals travel through nerves.
-
-[**cihanatak.com**](https://cihanatak.com/en) &nbsp;·&nbsp; [Research](https://cihanatak.com/en/research)
-
-### [Living Runtime](https://github.com/cihanatak/lr-memory) for Claude Code
-
-[**LR Memory**](https://github.com/cihanatak/lr-memory/tree/main/plugins/lr-memory) recalls decisions from earlier sessions. [**COL**](https://github.com/cihanatak/lr-memory/tree/main/plugins/col) (Cognitive Operating Loop) checks the agent’s claims against files, commits and test output. [**Mind**](https://github.com/cihanatak/lr-memory/tree/main/plugins/mind) shows what passed, what failed and what still needs testing.
-
-> Three tests pass. Change `>= 50` to `> 50`. Can the agent reuse that result? [**Try the offline demo →**](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/README.md)
+<a href="https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/checkout.md">
+  <picture>
+    <source media="(max-width: 680px)" srcset="./assets/lr-checkout-small.webp">
+    <img src="./assets/lr-checkout.webp" width="100%" alt="Scripted checkout demo. Free shipping changes from total &gt;= 50 to total &gt; 50. LR Memory recalls the original rule. COL (Cognitive Operating Loop) blocks a test result from before the edit. Mind shows 3 reports checked and 1 flagged.">
+  </picture>
+</a>
 
 <details>
-<summary>Demo setup, test results and pilot studies</summary>
+<summary><strong>Watch the 22-second replay</strong> · Test results and pilot studies</summary>
 
-**Offline checkout demo**  
-The edit removes free shipping for an order of exactly 50. COL flags the stale report, and rerunning the tests exposes the bug. The demo uses real Python tests and scripted replies. With COL 0.3.0, Python 3.12 and 3.13 reproduced [all three decisions](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/expected-output.txt).
+### Would you ship this edit?
 
-[Demo in Turkish](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/README.tr.md) · [LR Memory, COL and Mind together](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/checkout.md) · [Setup](https://github.com/cihanatak/lr-memory#install)
+[**LR Memory**](https://github.com/cihanatak/lr-memory/tree/main/plugins/lr-memory) retrieves the original shipping rule from a previous session. [**COL**](https://github.com/cihanatak/lr-memory/tree/main/plugins/col) (Cognitive Operating Loop) blocks the claim that all three tests passed because the code changed after the run. The rerun exposes the bug at exactly 50. [**Mind**](https://github.com/cihanatak/lr-memory/tree/main/plugins/mind) reads the log and shows one flagged report out of three.
+
+[![After a one-character edit, COL flags the stale test report. The rerun fails at 50. Restoring the rule and rerunning the tests supports the claim.](https://raw.githubusercontent.com/cihanatak/lr-memory/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/col-demo.gif)](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/README.md)
+
+The offline example uses scripted messages and real Python tests. With LR Memory 0.3.6, COL 0.3.0 and Mind 0.1.0, Python 3.12 and 3.13 reproduced [all three decisions](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/expected-output.txt). These three reports illustrate one case and cannot establish an error rate for live agents.
+
+[Full output](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/living-runtime-output.txt) · [Python example](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/living_runtime.py) · [COL only](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/README.md) · [Türkçe](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/README.tr.md)
 
 **Repository tests · 27 December 2026**  
 [258 tests passed in each of six configurations](https://github.com/cihanatak/lr-memory/actions/runs/52133345035) across Linux, macOS and Windows at [`7184c16`](https://github.com/cihanatak/lr-memory/commit/7184c1667985d54aa92a39cfce201b0d1ebe8967). Plugin versions were COL 0.4.0, LR Memory 0.3.6 and [Mind](https://github.com/cihanatak/lr-memory/tree/main/plugins/mind) 0.1.0.
@@ -28,9 +41,11 @@ The edit removes free shipping for an order of exactly 50. COL flags the stale r
 - [COL · Answer review at `f014376`](https://github.com/cihanatak/lr-memory/blob/f0143761dabf0c503c53aaaddc2a22b7971e21ad/bench/refute/README.md) — A reviewer flagged 16 of 24 answers for correction. In those 16, blinded model judges counted 16 misleading sentences before correction and 7 after, excluding deliberately altered numbers. Counts fell in 8 answers, rose in 2 and stayed the same in 6 (p = 0.11). This pilot covered my own conversations and used one reviewer model. The optional reader uses Claude tokens.
 - [LR Memory 0.3.0 · Recall across sessions](https://github.com/cihanatak/lr-memory/blob/f0143761dabf0c503c53aaaddc2a22b7971e21ad/bench/cross_session/DESIGN.md) — Across five paired runs of one task on one model, Claude Code passed 3 of 20 memory checks with built-in memory alone and 12 of 20 with LR Memory. Both missed the request to keep answers short in every run.
 
+[![Earlier LR Memory 0.3.0 pilot. On one task with Sonnet 5.5, built-in memory passed 3 of 20 checks versus 12 of 20 with LR Memory across five paired runs.](./assets/lr-recall.svg)](https://github.com/cihanatak/lr-memory/blob/f0143761dabf0c503c53aaaddc2a22b7971e21ad/bench/cross_session/DESIGN.md)
+
 </details>
 
-### More projects
+I teach biophysics and build open-source software for AI and neuroscience.
 
-- [**BurnMeter**](https://github.com/cihanatak/BurnMeter) tracks usage and estimated costs locally for each Claude Code and Codex chat.
-- [**NCVD Tool**](https://github.com/cihanatak/Cihan_NCVD_Tool) uses paired nerve recordings to estimate the distribution of conduction velocities.
+[**BurnMeter**](https://github.com/cihanatak/BurnMeter) tracks usage and estimated costs locally for each Claude Code and Codex chat.  
+[**NCVD Tool**](https://github.com/cihanatak/Cihan_NCVD_Tool) estimates nerve conduction velocity distributions from paired recordings.
