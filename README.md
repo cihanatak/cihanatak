@@ -7,13 +7,13 @@
 
 <p align="center">
   <a href="https://github.com/cihanatak/lr-memory#install"><strong>Install Living Runtime</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/checkout.md"><strong>Run the demo</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/checkout.tr.md">Türkçe</a> &nbsp; · &nbsp;
+  <a href="https://github.com/cihanatak/lr-memory/blob/045829178d89d49fee66639eb35a34a4adf709f0/examples/checkout.md"><strong>Run the demo</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/cihanatak/lr-memory/blob/045829178d89d49fee66639eb35a34a4adf709f0/examples/checkout.tr.md">Türkçe</a> &nbsp; · &nbsp;
   <a href="https://cihanatak.com/en">cihanatak.com</a> &nbsp; · &nbsp;
   <a href="https://cihanatak.com/en/research">Research</a>
 </p>
 
-<a href="https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/checkout.md">
+<a href="https://github.com/cihanatak/lr-memory/blob/045829178d89d49fee66639eb35a34a4adf709f0/examples/checkout.md">
   <picture>
     <source media="(max-width: 680px)" srcset="./assets/lr-checkout-small.webp">
     <img src="./assets/lr-checkout.webp" width="100%" alt="Scripted checkout demo. Free shipping changes from total &gt;= 50 to total &gt; 50. LR Memory recalls the original rule. COL (Cognitive Operating Loop) blocks a test result from before the edit. Mind shows 3 reports checked and 1 flagged.">
@@ -27,7 +27,7 @@
 
 [**LR Memory**](https://github.com/cihanatak/lr-memory/tree/main/plugins/lr-memory) retrieves the original shipping rule from a previous session. [**COL**](https://github.com/cihanatak/lr-memory/tree/main/plugins/col) (Cognitive Operating Loop) blocks the claim that all three tests passed because the code changed after the run. The rerun exposes the bug at exactly 50. [**Mind**](https://github.com/cihanatak/lr-memory/tree/main/plugins/mind) reads the log and shows one flagged report out of three.
 
-[![After a one-character edit, COL flags the stale test report. The rerun fails at 50. Restoring the rule and rerunning the tests supports the claim.](https://raw.githubusercontent.com/cihanatak/lr-memory/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/col-demo.gif)](https://github.com/cihanatak/lr-memory/blob/5bb57867780510dae565cf0f7dfab35f67d3f525/examples/README.md)
+[![After a one-character edit, COL flags the stale test report. The rerun fails at 50. Restoring the rule and rerunning the tests supports the claim.](https://raw.githubusercontent.com/cihanatak/lr-memory/045829178d89d49fee66639eb35a34a4adf709f0/examples/col-demo.gif)](https://github.com/cihanatak/lr-memory/blob/045829178d89d49fee66639eb35a34a4adf709f0/examples/README.md)
 
 The offline example uses scripted messages and real Python tests. On 27 December 2026, both examples matched their recorded outputs on Python 3.12 and 3.13 with LR Memory 0.3.6, COL 0.4.0 and Mind 0.1.0. COL reproduced [all three decisions](https://github.com/cihanatak/lr-memory/blob/045829178d89d49fee66639eb35a34a4adf709f0/examples/expected-output.txt). These three reports illustrate one case and cannot establish an error rate for live agents.
 
