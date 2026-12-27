@@ -1,12 +1,23 @@
 [![Cihan Atak, AI Engineer. Living Runtime, memory and verification for AI agents.](./assets/living-runtime.png)](https://github.com/cihanatak/lr-memory)
 
 <p align="center">
-  <a href="https://github.com/cihanatak/lr-memory"><strong>Explore Living Runtime</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/cihanatak/lr-memory/blob/main/bench/cross_session/DESIGN.md">Read the benchmark</a> &nbsp; · &nbsp;
-  <a href="https://cihanatak.com/en">Portfolio</a>
+  <a href="https://github.com/cihanatak/lr-memory/blob/col-demo/examples/README.md"><strong>Try the COL demo</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/cihanatak/lr-memory">Living Runtime on GitHub</a> &nbsp; · &nbsp;
+  <a href="https://cihanatak.com/en">Personal site</a> &nbsp; · &nbsp;
+  <a href="https://github.com/cihanatak/lr-memory/blob/col-demo/examples/README.tr.md">Türkçe</a>
 </p>
 
-I’m **Cihan Atak**, an AI engineer and the creator of **Living Runtime (LR)**. I build tools that help coding agents pick up unfinished work and check their answers against evidence.
+I’m **Cihan Atak**, an AI engineer building [**Living Runtime**](https://github.com/cihanatak/lr-memory) for Claude Code. What should a coding agent remember tomorrow? And what evidence should it have before saying it’s done?
+
+## “All 3 tests passed.” When?
+
+Three tests pass. Then `total >= 50` becomes `total > 50`. The simulated agent repeats the old result. **COL flags the stale claim.** A rerun shows that a customer spending exactly 50 now pays for shipping.
+
+[![A one-character edit invalidates a passing run. COL stops the stale report. After a fix and a fresh run, the same claim passes.](https://raw.githubusercontent.com/cihanatak/lr-memory/028b9c1971ddd0a562d1bcef449378cdd6068ec6/examples/col-demo.gif)](https://github.com/cihanatak/lr-memory/blob/col-demo/examples/README.md)
+
+[**Run it locally**](https://github.com/cihanatak/lr-memory/blob/col-demo/examples/README.md) · [Inspect the script](https://github.com/cihanatak/lr-memory/blob/col-demo/examples/col_demo.py) · [See all three decisions](https://github.com/cihanatak/lr-memory/blob/col-demo/examples/expected-output.txt)
+
+The demo runs real tests and the COL 0.2.4 Stop hook on simulated agent messages. Python 3.9+ is enough. No Claude account or API key required.
 
 ## Three open-source plugins for Claude Code
 
