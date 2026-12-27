@@ -17,7 +17,15 @@ Three tests pass. Then `total >= 50` becomes `total > 50`. The simulated agent r
 
 [**Run it locally**](https://github.com/cihanatak/lr-memory/blob/col-demo/examples/README.md) · [Inspect the script](https://github.com/cihanatak/lr-memory/blob/col-demo/examples/col_demo.py) · [See all three decisions](https://github.com/cihanatak/lr-memory/blob/col-demo/examples/expected-output.txt)
 
-The demo runs real tests and the COL 0.2.4 Stop hook on simulated agent messages. Python 3.9+ is enough. No Claude account or API key required.
+The demo runs real Python tests with **COL 0.3.0** and scripted agent messages. All three decisions matched on Python 3.12 and 3.13. No Claude account or API key required. [Try the same case with LR Memory and Mind](https://github.com/cihanatak/lr-memory/blob/col-demo/examples/checkout.md).
+
+[**157 tests passed in each of six configurations**](https://github.com/cihanatak/lr-memory/actions/runs/52085155232) across Linux, macOS and Windows on 27 December 2026.
+
+## Can the right number tell the wrong story?
+
+One report said 44,492 jobs were waiting. That was the candidate list. The queue held about 5,400. With `/col:refute`, a second model checks a claim against what the session actually recorded.
+
+In a [blind comparison of 16 selected answers](https://github.com/cihanatak/lr-memory/blob/f0143761dabf0c503c53aaaddc2a22b7971e21ad/bench/refute/README.md), model reviewers counted **16 misleading sentences before correction and 7 after**. The count fell in eight answers, rose in two and stayed the same in six. This was a small pilot on my own conversations (p = 0.11). The optional reader uses Claude tokens.
 
 ## Three open-source plugins for Claude Code
 
@@ -47,7 +55,7 @@ I switched to BM25 ranking and added a regression test. The right conversation c
 
 [![Five paired runs of one task. Claude Code passed 3 of 20 memory checks with built-in memory and 12 of 20 with LR Memory 0.3.0.](./assets/lr-recall.svg)](https://github.com/cihanatak/lr-memory/blob/main/bench/cross_session/DESIGN.md)
 
-This pilot covered one task on one model. The agent recalled more facts with LR Memory, but still missed the request to keep its answer short. [See the test cases and limitations](https://github.com/cihanatak/lr-memory/blob/main/bench/cross_session/DESIGN.md).
+This earlier LR Memory 0.3.0 pilot covered one task on one model. The agent recalled more facts with LR Memory, but still missed the request to keep its answer short. [See the test cases and limitations](https://github.com/cihanatak/lr-memory/blob/main/bench/cross_session/DESIGN.md).
 
 ## Work with me
 
