@@ -7,13 +7,13 @@
 
 <p align="center">
   <a href="https://github.com/cihanatak/lr-memory#install"><strong>Install Living Runtime</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/cihanatak/lr-memory/blob/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/checkout.md"><strong>Run the demo</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/cihanatak/lr-memory/blob/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/checkout.tr.md">Türkçe</a> &nbsp; · &nbsp;
+  <a href="https://github.com/cihanatak/lr-memory/blob/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/checkout.md"><strong>Run the demo</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/cihanatak/lr-memory/blob/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/checkout.tr.md">Türkçe</a> &nbsp; · &nbsp;
   <a href="https://cihanatak.com/en">cihanatak.com</a> &nbsp; · &nbsp;
   <a href="https://cihanatak.com/en/research">Research</a>
 </p>
 
-<a href="https://github.com/cihanatak/lr-memory/blob/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/checkout.md">
+<a href="https://github.com/cihanatak/lr-memory/blob/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/checkout.md">
   <picture>
     <source media="(max-width: 680px)" srcset="./assets/lr-checkout-small.webp">
     <img src="./assets/lr-checkout.webp" width="100%" alt="Scripted checkout demo. Free shipping changes from total &gt;= 50 to total &gt; 50. LR Memory recalls the original rule. COL (Cognitive Operating Loop) blocks a test result from before the edit. Mind shows 3 reports checked and 1 flagged.">
@@ -27,14 +27,16 @@
 
 [**LR Memory**](https://github.com/cihanatak/lr-memory/tree/main/plugins/lr-memory) retrieves the original shipping rule from a previous session. [**COL**](https://github.com/cihanatak/lr-memory/tree/main/plugins/col) (Cognitive Operating Loop) blocks the claim that all three tests passed because the code changed after the run. The rerun exposes the bug at exactly 50. [**Mind**](https://github.com/cihanatak/lr-memory/tree/main/plugins/mind) reads the log and shows one flagged report out of three.
 
-[![After a one-character edit, COL flags the stale test report. The rerun fails at 50. Restoring the rule and rerunning the tests supports the claim.](https://raw.githubusercontent.com/cihanatak/lr-memory/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/col-demo.gif)](https://github.com/cihanatak/lr-memory/blob/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/README.md)
+[![After a one-character edit, COL flags the stale test report. The rerun fails at 50. Restoring the rule and rerunning the tests supports the claim.](https://raw.githubusercontent.com/cihanatak/lr-memory/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/col-demo.gif)](https://github.com/cihanatak/lr-memory/blob/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/README.md)
 
-The offline example uses scripted messages and real Python tests. On 28 December 2026, both examples matched their recorded outputs on Python 3.12 and 3.13 with LR Memory 0.3.6, COL 0.4.1 and Mind 0.1.0. COL reproduced [all three decisions](https://github.com/cihanatak/lr-memory/blob/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/expected-output.txt). These three reports illustrate one case and cannot establish an error rate for live agents.
+The offline example uses scripted messages and real Python tests. On 29 December 2026, both examples matched their recorded outputs on Python 3.12 and 3.13 with LR Memory 0.3.6, COL 0.5.0 and Mind 0.1.1. COL reproduced [all three decisions](https://github.com/cihanatak/lr-memory/blob/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/expected-output.txt). These three reports illustrate one case and cannot establish an error rate for live agents.
 
-[Full output](https://github.com/cihanatak/lr-memory/blob/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/living-runtime-output.txt) · [Python example](https://github.com/cihanatak/lr-memory/blob/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/living_runtime.py) · [COL only](https://github.com/cihanatak/lr-memory/blob/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/README.md) · [Türkçe](https://github.com/cihanatak/lr-memory/blob/b517d5ba9e5f3d50a2c6a3cbe96d8d5e2498e54e/examples/README.tr.md)
+[Full output](https://github.com/cihanatak/lr-memory/blob/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/living-runtime-output.txt) · [Python example](https://github.com/cihanatak/lr-memory/blob/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/living_runtime.py) · [COL only](https://github.com/cihanatak/lr-memory/blob/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/README.md) · [Türkçe](https://github.com/cihanatak/lr-memory/blob/b1ae4fb6721403f5191a2e678156adb0e620e685/examples/README.tr.md)
 
 **Repository tests · 28 December 2026**  
-[370 tests passed in each of six configurations](https://github.com/cihanatak/lr-memory/actions/runs/52173082393) across Linux, macOS and Windows at [`eb254e2`](https://github.com/cihanatak/lr-memory/commit/eb254e2859a114bdf1dbb124847219ea650e2688). Plugin versions were COL 0.4.1, LR Memory 0.3.6 and [Mind](https://github.com/cihanatak/lr-memory/tree/main/plugins/mind) 0.1.0.
+[389 tests passed in each of six configurations](https://github.com/cihanatak/lr-memory/actions/runs/52380301722) across Linux, macOS and Windows at [`f16952d`](https://github.com/cihanatak/lr-memory/commit/f16952deb69d501059274584aa262b0ecf7fb265). Plugin versions were COL 0.5.0, LR Memory 0.3.6 and [Mind](https://github.com/cihanatak/lr-memory/tree/main/plugins/mind) 0.1.1.
+
+[COL 0.5.0 · Background review](https://github.com/cihanatak/lr-memory/blob/f16952deb69d501059274584aa262b0ecf7fb265/bench/refute/README.md) · Model judges upheld 40 of 56 objections across 30 more answers from my own work (71%, 95% interval 57–83%). Only one judge assessed 14 objections. In a replay, pausing only for objections that could change a decision reduced interruptions from 25 to 7. I chose the rule after seeing those answers, so it still needs testing on new data. This optional check uses Claude tokens.
 
 [COL screen check](https://github.com/cihanatak/lr-memory/blob/eb254e2859a114bdf1dbb124847219ea650e2688/plugins/col/README.md#what-was-measured-and-what-was-left-out) · In a replay of 2,783 turns from my own work, mostly browser games, two models reviewed the prompts blind. They judged 4 of 8 warranted with COL 0.4.0 and 6 of 7 with 0.4.1. Those same turns informed the fix. On 40 separate closing messages, the judges agreed on 39 and both versions matched them on 35.
 
